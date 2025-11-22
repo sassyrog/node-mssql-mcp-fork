@@ -1,0 +1,22 @@
+{
+	"mcp": {
+		"servers": {
+			"mssql-nodejs-local": {
+				"type": "stdio",
+				"command": "node",
+				"args": [
+					"C:\\Users\\roger\\Projects\\SQL-AI-samples\\MssqlMcp\\Node\\dist\\index.js"
+				],
+				"env": {
+					"SERVER_NAME": "localhost,1433",
+					"DATABASE_NAME": "appdb",
+					"READONLY": "false",
+					"AUTH_TYPE": "sql",
+					"TRUST_SERVER_CERTIFICATE": "true",
+					"SQL_USER": "sa",
+					"SQL_PASSWORD": "YourStrong!Passw0rd"
+				}
+			}
+		}
+	}
+}
